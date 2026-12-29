@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/itikaa/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/itikaa/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/itikaa/LeetCode/tree/master/0463-island-perimeter) |
+| [0494-target-sum](https://github.com/itikaa/LeetCode/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/itikaa/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/itikaa/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/itikaa/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0375-guess-number-higher-or-lower-ii](https://github.com/itikaa/LeetCode/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0410-split-array-largest-sum](https://github.com/itikaa/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/itikaa/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/itikaa/LeetCode/tree/master/0494-target-sum) |
 | [0788-rotated-digits](https://github.com/itikaa/LeetCode/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/itikaa/LeetCode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/itikaa/LeetCode/tree/master/1140-stone-game-ii) |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/itikaa/LeetCode/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/itikaa/LeetCode/tree/master/0079-word-search) |
+| [0494-target-sum](https://github.com/itikaa/LeetCode/tree/master/0494-target-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itikaa/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2174-next-greater-numerically-balanced-number](https://github.com/itikaa/LeetCode/tree/master/2174-next-greater-numerically-balanced-number) |
 | [2708-maximum-strength-of-a-group](https://github.com/itikaa/LeetCode/tree/master/2708-maximum-strength-of-a-group) |
@@ -811,4 +814,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/itikaa/LeetCode/tree/master/0319-bulb-switcher) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/itikaa/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/itikaa/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
